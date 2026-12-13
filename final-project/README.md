@@ -123,11 +123,11 @@ final-project/
 
 | Name              | Position | Responsibilities |
 |-------------------|------| ------------------|
-| **Ahmed Faker**   | Team Leader    | Backend Development |
+| **Ahmed Faker**   | Team Leader    | Data Processing & Backend Development |
 | **Amira Adel**    | Team Member    | Data modeling & Visualization |
-| **Esraa Badr**    | Team Member    | Frontend Development |
+| **Esraa Badr**    | Team Member    | Data Visualization &Frontend Development |
 | **Ali Abdelsalam**| Team Member    | Data Processing |
-| **Mariam Skoot**  | Team Member    | Analysis & AI System |
+| **Mariam Skoot**  | Team Member    | Analysis & Data Processing & AI System |
 
 ---
 <div align="center">
