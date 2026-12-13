@@ -20,7 +20,8 @@ This final project delivers a complete **E-Commerce Data Analytics & AI-Powered 
 We build an end-to-end system that includes:
 - **ETL Pipeline** using Python  
 - **Dimensional Data Modeling** with SQL (Star Schema)  
-- **Interactive Dashboards** in Power BI  
+- **Interactive Dashboards** in Power BI
+- **Interactive Web Platform**
 - **AI Agent** for intelligent business insights and recommendations  
 
 The goal is to transform raw e-commerce data into actionable intelligence that supports better decision-making.
