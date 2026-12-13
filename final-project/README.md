@@ -32,6 +32,7 @@ The goal is to transform raw e-commerce data into actionable intelligence that s
 - [x] Design and implement an ETL pipeline using Python
 - [x] Build a Star Schema data model in SQL
 - [x] Create comprehensive Power BI dashboards for e-commerce KPIs
+- [x] Develop an interactive web platform
 - [x] Develop an AI Agent that generates business insights and recommendations
 - [x] Deliver a complete, production-ready analytics solution
 
@@ -43,7 +44,7 @@ The goal is to transform raw e-commerce data into actionable intelligence that s
 final-project/
 ├── AdventureWorks_Cleaned/                   # Cleaned & processed datasets
 ├── powerbi/                # Power BI report files (.pbix)
-├── notebooks/              # Analysis & experimentation
+├── notebooks/              # ETL & Analysis & experimentation
 ├── results/                # Final outputs, screenshots & reports
 └── README.md               # This file
 
