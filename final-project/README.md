@@ -96,15 +96,9 @@ final-project/
 
 
 ### Ridix Web
-<p align="center">
-  <img src="Picture1.png" alt="Dashboard Page 1" width="100%">
-</p>
-
 <table>
   <p align="center">
-    <td width="50%">
       <img src="Picture6.png" alt="web Page 1" width="100%">
-    </td>      
   </p>
   <tr>
     <td width="50%">
