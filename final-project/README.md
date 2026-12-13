@@ -33,7 +33,7 @@ The goal is to transform raw e-commerce data into actionable intelligence that s
 - [x] Build a Star Schema data model in SQL
 - [x] Create comprehensive Power BI dashboards for e-commerce KPIs
 - [x] Develop an AI Agent that generates business insights and recommendations
-- [ ] Deliver a complete, production-ready analytics solution
+- [x] Deliver a complete, production-ready analytics solution
 
 ---
 
@@ -96,11 +96,17 @@ final-project/
 
 
 ### Ridix Web
+<p align="center">
+  <img src="Picture1.png" alt="Dashboard Page 1" width="100%">
+</p>
+
 <table>
-  <tr>
+  <p align="center">
     <td width="50%">
       <img src="Picture6.png" alt="web Page 1" width="100%">
-    </td>
+    </td>      
+  </p>
+  <tr>
     <td width="50%">
       <img src="Picture7.png" alt="web Page 2" width="100%">
     </td>
