@@ -126,7 +126,7 @@ final-project/
 | **Ahmed Faker**   | Team Leader    | Data Processing & Backend Development |
 | **Amira Adel**    | Team Member    | Data modeling & Visualization |
 | **Esraa Badr**    | Team Member    | Data Visualization &Frontend Development |
-| **Ali Abdelsalam**| Team Member    | Data Processing |
+| **Ali Abdelsalam**| Team Member    | Data Processing & AI System |
 | **Mariam Skoot**  | Team Member    | Analysis & Data Processing & AI System |
 
 ---
