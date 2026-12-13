@@ -42,10 +42,7 @@ The goal is to transform raw e-commerce data into actionable intelligence that s
 ```text
 final-project/
 ├── AdventureWorks_Cleaned/                   # Cleaned & processed datasets
-├── etl/                    # Python ETL scripts
-├── sql/                    # Star Schema scripts & queries
 ├── powerbi/                # Power BI report files (.pbix)
-├── ai-agent/               # AI Agent code & logic
 ├── notebooks/              # Analysis & experimentation
 ├── results/                # Final outputs, screenshots & reports
 └── README.md               # This file
@@ -55,7 +52,7 @@ final-project/
 
 ## 🛠️ Tech Stack
 
-- **Language:** Python, SQL, DAX
+- **Language:** Python, SQL, DAX, Next.js
 - **Libraries:** Pandas, NumPy, Scikit-learn, TensorFlow/PyTorch
 - **Visualization:** PowerBI
 
@@ -66,6 +63,7 @@ final-project/
 | Type              | Description                     | Link |
 |-------------------|----------------------------------|------|
 | **AdventureWorks Raw Dataset** | SQL Server Backup (`.bak`) | [Download](https://drive.google.com/file/d/1DFI2yL-FK0fs7zaeuRkjFMkr0Tov1iHU/view?usp=sharing) |
+| **Project Drive** | Documrntaion, Video, Presentation | [View](https://drive.google.com/drive/folders/1rhsXyOsZi5yt9Bt_pVP8XQrOORqQhmuW?usp=sharing) |
 
 ---
 
@@ -127,7 +125,7 @@ final-project/
 | **Amira Adel**    | Team Member    | Data modeling & Visualization |
 | **Esraa Badr**    | Team Member    | Frontend Development |
 | **Ali Abdelsalam**| Team Member    | Data Processing |
-| **Mariam Skoot**  | Team Member    | AI System |
+| **Mariam Skoot**  | Team Member    | Analysis & AI System |
 
 ---
 <div align="center">
