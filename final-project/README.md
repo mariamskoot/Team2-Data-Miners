@@ -71,9 +71,50 @@ final-project/
 ## 📈 Results
 ### Ridix Dashboard
 
+<p align="center">
+  <img src="Picture1.png" alt="Dashboard Page 1" width="100%">
+</p>
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="Picture2.png" alt="Dashboard Page 2" width="100%">
+    </td>
+    <td width="50%">
+      <img src="Picture3.png" alt="Dashboard Page 3" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="Picture4.png" alt="Dashboard Page 4" width="100%">
+    </td>
+    <td width="50%">
+      <img src="Picture5.png" alt="Dashboard Page 5" width="100%">
+    </td>
+  </tr>
+</table>
+
 
 ### Ridix Web
+<table>
+  <tr>
+    <td width="50%">
+      <img src="Picture6.png" alt="web Page 1" width="100%">
+    </td>
+    <td width="50%">
+      <img src="Picture7.png" alt="web Page 2" width="100%">
+    </td>
+     <td width="50%">
+      <img src="Picture8.png" alt="web Page 3" width="100%">
+    </td>
+  </tr>
 
+</table>
+
+### Infographic
+<p align="center">
+  <img src="Infographic.jpg" alt="Infographic" width="100%">
+</p>
 
 ---
 
