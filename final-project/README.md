@@ -69,8 +69,11 @@ final-project/
 ---
 
 ## 📈 Results
+### Ridix Dashboard
 
-(images)
+
+### Ridix Web
+
 
 ---
 
