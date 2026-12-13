@@ -66,6 +66,7 @@ final-project/
 | Type              | Description                     | Link |
 |-------------------|----------------------------------|------|
 | **AdventureWorks Raw Dataset** | SQL Server Backup (`.bak`) | [Download](https://drive.google.com/file/d/1DFI2yL-FK0fs7zaeuRkjFMkr0Tov1iHU/view?usp=sharing) |
+
 ---
 
 ## 📈 Results
@@ -120,13 +121,13 @@ final-project/
 
 ## 👥 Team Members
 
-| Name              | Role |
-|-------------------|------|
-| **Ahmed Faker**   | -    |
-| **Amira Adel**    | -    |
-| **Esraa Badr**    | -    |
-| **Ali Abdelsalam**| -    |
-| **Mariam Skoot**  | -    |
+| Name              | Position | Responsibilities |
+|-------------------|------| ------------------|
+| **Ahmed Faker**   | Team Leader    | Backend Development |
+| **Amira Adel**    | Team Member    | Data modeling & Visualization |
+| **Esraa Badr**    | Team Member    | Frontend Development |
+| **Ali Abdelsalam**| Team Member    | Data Processing |
+| **Mariam Skoot**  | Team Member    | AI System |
 
 ---
 <div align="center">
